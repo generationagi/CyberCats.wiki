@@ -37,14 +37,16 @@ Architecture:
 The project is organised as follows:
 
 - assets: Contains images, sounds, and music.
-- 
-- 
 
-Game Controls:
-- Use the arrow keys to move the character.
-- Press the Spacebar to jump.
-- Collect power-ups by touching them.
-- Avoid enemies and obstacles.
+Game requirements:
+
+The main characters are CybetCat (player) and the Slime (enemies):
+- The user, using the arrow keys, can move the CybetCat to the right and left. And using the space bar, the CyberCat can jump over the blocks.
+- The CyberCat must collect the magic mushrooms.
+- The Slime must move from right to left on one block.
+- To lose the game. The CyberCat collides with enemies or falls into lava
+- To win a game in CyberCat and go to the level 1, the CyberCat has to reach the exit door.
+
 
 Contributing:
 We are team of four contributers and we regularly meet to discuss ideas before commit changes to the repository. 
