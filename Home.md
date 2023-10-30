@@ -1,31 +1,20 @@
 # Welcome to the CyberCats wiki!
 
-Introduction:
+## Introduction:
 This wiki serves as documentation for our team's platform game project. It provides information on the game concept, development, and how to get started.
 
-Getting Started:
+## Getting Started:
 Before contributing to the project, make sure you have the following tools and prerequisites installed on your local machine:
 
 - Python 3.6 or higher
 - Pygame library
 - Git version control system
 
-Clone the Repository:
-To get started, clone the project repository from GitHub:
 
-git clone https://github.com/gocryptodomain/CyberCats
-
-
-Installation:
+## Installation:
 1. Navigate to the project directory.
-2. Install the required Python packages:
-   
-   pip install -r requirements.txt
-  
-3. Run the game:
-  
-   python main.py
-   
+2. Install the required Python packages: pip install -r requirements.txt  
+3. Run the game:  python main.py   
 
 Project Overview:
 Our platform game, titled "Cyber Cats," is an exciting 2D side-scrolling game where the player controls a character who embarks on a quest to defeat enemies, collect treasures, and reach the final point to pass to the next level. The game features multiple levels, power-ups, and obstacles.
@@ -34,7 +23,8 @@ Game Design Document (GDD):
 
 Diagrams
 
-Float chart (https://github.com/gocryptodomain/CyberCats/blob/main/Collision/diagram%20(1).jpg)
+
+Float chart https://github.com/gocryptodomain/CyberCats/blob/main/Collision/diagram%20(1).jpg
 
 
 Architecture:
