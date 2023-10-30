@@ -25,7 +25,7 @@ Diagrams
 
 
 Float chart 
-(https://github.com/gocryptodomain/CyberCats/assets/101332023/5f73fa43-15e6-46bb-8841-5038f328daee)
+![Flow chart](https://github.com/gocryptodomain/CyberCats/assets/101332023/5f73fa43-15e6-46bb-8841-5038f328daee)
 
 
 Architecture:
@@ -44,7 +44,7 @@ The main characters are CybetCat (player) and the Slime (enemies):
 
 
 Contributing:
-We are team of four contributers and we regularly meet to discuss ideas before commit changes to the repository. 
+We are team of four amazing stunedscontributers and we regularly meet to discuss ideas before commit changes to the repository. 
 
 Art and Assets:
 We have created character sprites, platforms, and backgrounds using graphic design and AI generative tools. All art assets are located in the (assets/images) img directory.
