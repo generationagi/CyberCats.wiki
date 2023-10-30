@@ -24,7 +24,8 @@ Game Design Document (GDD):
 Diagrams
 
 
-Float chart https://github.com/gocryptodomain/CyberCats/blob/main/Collision/diagram%20(1).jpg
+Float chart 
+(https://github.com/gocryptodomain/CyberCats/assets/101332023/5f73fa43-15e6-46bb-8841-5038f328daee)
 
 
 Architecture:
