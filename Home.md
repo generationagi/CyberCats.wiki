@@ -21,7 +21,7 @@ Our platform game, titled "Cyber Cats," is an exciting 2D side-scrolling game wh
 
 Game Design Document (GDD):
 
-Basic mapping
+## Basic mapping
 ![basic mapping](https://github.com/gocryptodomain/CyberCats/blob/main/Documentation/Basic%20mapping.png)
 
 
