@@ -20,19 +20,22 @@ Project Overview:
 Our platform game, titled "Cyber Cats," is an exciting 2D side-scrolling game where the player controls a character who embarks on a quest to defeat enemies, collect treasures, and reach the final point to pass to the next level. The game features multiple levels, power-ups, and obstacles.
 
 Game Design Document (GDD):
-![game plan.docx](https://github.com/gocryptodomain/CyberCats/files/13205379/game.plan.docx)
+![game plan.docx]
+(https://github.com/gocryptodomain/CyberCats/files/13205379/game.plan.docx)
 
 
 Diagrams
 
 Basic mapping
-![](https://github.com/gocryptodomain/CyberCats/blob/main/Documentation/Basic%20mapping.png)
+![basic mapping]
+(https://github.com/gocryptodomain/CyberCats/blob/main/Documentation/Basic%20mapping.png)
 
 
 Use Case 
-![](https://github.com/gocryptodomain/CyberCats/blob/main/Documentation/Use_Case.drawio%20(1).drawio.png)
+![use case]
+(https://github.com/gocryptodomain/CyberCats/blob/main/Documentation/Use_Case.drawio%20(1).drawio.png)
 
-Float chart 
+Flow chart 
 ![Flow chart](https://github.com/gocryptodomain/CyberCats/assets/101332023/5f73fa43-15e6-46bb-8841-5038f328daee)
 
 
