@@ -101,3 +101,5 @@ References:
 - Midjourney - https://www.midjourney.com/home/?callbackUrl=%2Fapp%2F
 - Sound library    - https://uppbeat.io/    - https://sfxr.me/
 
+# Presentation:[
+](https://www.canva.com/design/DAFyvrYSetU/BH_sf1vDNAkPtEyIPwUUWw/view?utm_content=DAFyvrYSetU&utm_campaign=designshare&utm_medium=link&utm_source=editor)
