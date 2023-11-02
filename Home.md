@@ -57,18 +57,17 @@ Sound and Music:
 Sound effects and background music are included in the img directory. We have credited artists and sources for all audio assets used.
 
 Testing:
-To run unit tests, use the following command:
-
-??????
-
+We excessively tested the game and editor while working with the code, by running py files and using print commands.
 
 Known Issues and Bugs:
-- 
-- 
+- if you place the lava and exit somewhere will be there at next level but not visible. 
+- jump sounds starts and main music stops completely
+- game over sound will play on loop. 
+- platforms stopped working
 
 
 Project Roadmap:
-- Milestone 1: Prototype (29.10.2023)
+- Milestone 1: Prototype (29.10.2023) 
   - Basic platforming mechanics.
   - One playable level.
 
