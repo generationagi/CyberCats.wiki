@@ -100,7 +100,4 @@ References:
 - Pygame Documentation https://www.pygame.org/docs/
 - Midjourney - https://www.midjourney.com/home/?callbackUrl=%2Fapp%2F
 - Sound library    - https://uppbeat.io/    - https://sfxr.me/
-- 
-- 
--
 
